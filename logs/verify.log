@@ -1,0 +1,24 @@
+C5: witness OK, girth 5, robust=20
+C6: witness OK, girth 6, robust=50
+C7: witness OK, girth 7, robust=112
+C8: witness OK, girth 8, robust=238
+C9: witness OK, girth 9, robust=492
+C10: witness OK, girth 10, robust=1002
+C11: witness OK, girth 11, robust=2024
+C12: witness OK, girth 12, robust=4070
+Petersen GP5-2: witness OK, girth 5, robust=1320
+GP7-2: witness OK, girth 5, robust=56168
+Heawood: witness OK, girth 6, robust=113234
+Mobius-Kantor GP8-3: witness OK, girth 6, robust=762446
+GP9-2: witness OK, girth 5, robust=1739964
+Dodecahedron GP10-2: witness OK, girth 5, robust=5137920
+Desargues GP10-3: witness OK, girth 6, robust=33078974
+C5: brute-force recount 20 == table
+C6: brute-force recount 50 == table
+C7: brute-force recount 112 == table
+C8: brute-force recount 238 == table
+C9: brute-force recount 492 == table
+C10: brute-force recount 1002 == table
+Petersen GP5-2: brute-force recount 1320 == table
+negative controls rejected as required
+ALL CHECKS PASS
