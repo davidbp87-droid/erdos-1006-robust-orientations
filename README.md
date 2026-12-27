@@ -39,7 +39,10 @@ witness orientation per graph in `data/results.csv`):
 | Dodecahedron GP(10,2) | 20 | 30 | 5 | 5137920 |
 | Desargues GP(10,3) | 20 | 30 | 6 | 33078974 |
 
-GP(n,k) is the generalised Petersen graph. Heawood is the 14-cycle
+For the cycles C_n the count is the closed form 2^n - 2n - 2
+(OEIS A052515; reviewer note, 2026-12-27), matching the C5--C12 rows
+above; the cycle rows are therefore not new data. GP(n,k) is the
+generalised Petersen graph. Heawood is the 14-cycle
 with chords i–(i+5) for odd i. In particular every graph in the table
 is fully orientable, with the stated exact count.
 
@@ -59,7 +62,9 @@ C5–C10 and Petersen; checks every witness in the table (edge set,
 acyclicity, every edge independent, girth); and runs negative controls
 (missing/extra arc, directed cycle) that must be rejected. The larger
 counts (GP(7,2) and up) rest on the C++ backtracker plus witness
-checks; no second full recount of those is included.
+checks; no second full recount is included in this package. (Reviewer
+note, 2026-12-27: the reviewer's own brute force over all orientations
+reproduced all 15 counts.)
 
 Reproduce the table: `g++ -O2 -std=c++17 -o count_robust
 code/count_robust.cpp && ./count_robust` (the Desargues row dominates
